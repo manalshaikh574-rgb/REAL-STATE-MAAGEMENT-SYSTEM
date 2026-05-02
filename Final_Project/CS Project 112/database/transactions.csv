@@ -1,0 +1,7 @@
+1,1001,Deposit,100000,Self
+2,1001,Transfer,1000,2001
+2,2001,Received,1000,1001
+3,1001,Buy_Property(Transfer),50000,2001
+3,2001,Sell_Property(Received),50000,1001
+3,3001,Commission(Received),2500,1001
+4,1001,Deposit,1e+007,Self
